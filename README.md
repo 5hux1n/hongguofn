@@ -1,5 +1,10 @@
 # 红果净化
 
+## 2.2.12
+
+[rootless](https://github.com/5hux1n/hongguofn/releases/download/v2.2.12/hongguofn_2.2.12_rootless.deb) · [roothide](https://github.com/5hux1n/hongguofn/releases/download/v2.2.12/hongguofn_2.2.12_roothide.deb)
+
+
 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 
 [官网](https://hongguo.goforit.si) · [下载最新版本](https://github.com/5hux1n/hongguofn/releases/latest) · [插件源](https://apt.mjh.im) · [问题反馈](https://pingme.pm/hongguo)
